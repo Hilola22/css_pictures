@@ -1,0 +1,52 @@
+.main{
+    width: 100%;
+    background: #191919;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.shape__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 600px;
+    width: 600px;
+    height: 400px;
+}
+.bigshape{
+    width: 40%;
+    height: 80%;
+    background: #f2ad43;
+    border-radius: 120px 120px 20px 20px;
+    overflow: hidden;
+}
+
+.sun{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #fff58f;
+    margin: 130px auto;
+}
+.first__shape{
+    width: 200px;
+    height: 200px;
+    background: #e08027;
+    border-radius: 50%;
+    margin: -180px -60px;
+    z-index: 1;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.second__shape{
+    width: 300px;
+    height: 380px;
+    background: #824b20;
+    border-radius: 50%;
+    margin: -200px 60px;
+    z-index: 0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}

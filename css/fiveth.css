@@ -1,0 +1,43 @@
+.main {
+  width: 100%;
+  height: 100vh;
+  background: #293462;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+.wrapper {
+  width: 320px;
+  height: 240px;
+  background: #293462;
+  display: grid;
+  place-items: center;
+}
+.circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #fff1c1;
+  position: relative;
+  overflow: hidden;
+}
+
+.big__rectangle{
+  width: 120px;
+  height: 120px;
+  background: #fe5f55;
+  position: absolute;
+  top: 70px;
+  left: 50px;
+  transform: rotate(43deg);
+}
+.small__retangle{
+  width: 30px;
+  height: 50px;
+  background: #fe5f55;
+  position: absolute;
+  top: 100px;
+  left: 0px;
+  transform: rotate(43deg);
+}
